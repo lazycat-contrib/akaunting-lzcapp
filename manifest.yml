@@ -29,8 +29,8 @@ services:
       - akaunting_db
   akaunting_db:
     # docker.io/library/mariadb:11.8-noble
-    # upstream: docker.io/library/mariadb:11.8.9-noble
-    image: registry.lazycat.cloud/czyt/library/mariadb:e15e7be553baa9d2
+    # upstream: docker.io/library/mariadb:11.8.10-noble
+    image: registry.lazycat.cloud/czyt/library/mariadb:6f3be3a0331b0f92
     environment:
       - MYSQL_DATABASE=akaunting
       - MYSQL_USER=admin
